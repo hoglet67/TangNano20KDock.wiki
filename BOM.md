@@ -42,7 +42,7 @@ Note: C23 shown on schematic as 47pF. Do not fit this part.
 | Multicomp Pro 2212S-20SG-85 1x20 way 0.1" female header| [CPC CN14539](https://cpc.farnell.com/multicomp-pro/2212s-20sg-85/socket-pcb-1-row-20way/dp/CN14539) | 2 | U2 | for Tang Nano 20K |
 | Cirrus Logic CS4354CSZ 24-bit DAC| [Mouser 777-CS4354-CSZ](https://www.mouser.co.uk/ProductDetail/777-CS4354-CSZ) | 1 | U3 | SOIC-14 |
 | TI SN74LV165AD 8-bit shift register | [Mouser 595-SN74LV165ADR](https://www.mouser.co.uk/ProductDetail/595-SN74LV165ADR) | 2 | U4-5 | SOIC-14 |
-| PMEG3020EP115 Schottky Diode | [Mouser 771-PMEG3020EP115](https://www.mouser.co.uk/ProductDetail/771-PMEG3020EP115) | 1 | D1 | |
+| PMEG3020EP115 30V 2A Schottky Diode | [Mouser 771-PMEG3020EP115](https://www.mouser.co.uk/ProductDetail/771-PMEG3020EP115) | 1 | D1 | 	SOD-128-2 |
 
 Note: All SOIC packages are the narrow body type (150 mil/3.9mm wide body)
 
@@ -51,7 +51,7 @@ Note: All SOIC packages are the narrow body type (150 mil/3.9mm wide body)
 |  Part Description | Supplier | Quantity | Part Ref | Notes |
 |-------------------|----------|----------|----------|-------|
 | Lumberg TM 0508 A/6 6-pin Mini DIN socket | [CPC CN25154](https://cpc.farnell.com/lumberg/tm-0508-a-6/socket-mini-din-chassis-6-way/dp/CN25154) | 1 | J1 | |
-| Multicomp Pro 2214S-40SG-85 2x20 way 0.1" female header | [CPC CN21247](https://cpc.farnell.com/multicomp-pro/2214s-40sg-85/connector-rcpt-40pos-2-54mm/dp/CN21247) | 1 | J2 | for Raspberry Pi |
+| Multicomp Pro 2214S-40SG-85 2x20 way 0.1" female header | [CPC CN21247](https://cpc.farnell.com/multicomp-pro/2214s-40sg-85/connector-rcpt-40pos-2-54mm/dp/CN21247) | 1 | J2 | |
 | 1x3-way 0.1" male header | ** | 1 | J3 | |
 | 1x20-way 0.1" male header | ** | 1 | J4 | |
 | 1x2-way 0.1" male header | ** | 1 | J5 | |
@@ -75,5 +75,5 @@ Note: All SOIC packages are the narrow body type (150 mil/3.9mm wide body)
 | Tang Nano 20K | [SiPeed Tang Nano 20K](https://www.aliexpress.com/item/1005005581148230.html) | 1 | N/A | |
 | Pro Signal USB-A to 2.1mm power cable | [CPC CS32868](https://cpc.farnell.com/pro-signal/psg91613/lead-usb-5-5mm-5v-dc-type-m-barrel/dp/CS32868) | 1 | N/A | optional |
 | M2.5 x 11mm brass hex spacer | [CPC PC01763](https://cpc.farnell.com/ettinger/05-02-113/spacer-hex-m2-5-11mm-length-brass/dp/PC01763) | 8 | N/A | |
-| M2.5 x 6mm machine screw | [CPC FN05316](https://cpc.farnell.com/multicomp-pro/mp006578/screw-pan-head-pozidriv-m2-5-6mm/dp/FN05316] | 12 | N/A |
+| M2.5 x 6mm machine screw | [CPC FN05316](https://cpc.farnell.com/multicomp-pro/mp006578/screw-pan-head-pozidriv-m2-5-6mm/dp/FN05316) | 12 | N/A |
 Pack of 100 |

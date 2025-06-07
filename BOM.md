@@ -12,7 +12,9 @@
 | 330R 1206 SMT | [Mouser 603-RC1206FR-07330RL](https://www.mouser.co.uk/ProductDetail/603-RC1206FR-07330RL) | 7 | R1-4,R12-14 |  |
 | 470R 1206 SMT | [Mouser 603-RC1206FR-07470RL](https://www.mouser.co.uk/ProductDetail/603-RC1206FR-07470RL) | 2 | R10-11 |  |
 | 3K3  1206 SMT | [Mouser 603-RC1206FR-073K3L](https://www.mouser.co.uk/ProductDetail/603-RC1206FR-073K3L)   | 3 | R5,R7-8 |  |
-| 10K 8 way SIL pack | | 2 | RP1-2 | |
+| Bourns 4K7 SIL pack (9 pins) | [Mouser 652-4609X-1LF-4.7K](https://www.mouser.co.uk/ProductDetail/652-4609X-1LF-4.7K) | 2 | RP1-2 | |
+
+Note: R23 shown on schematic as 100R; fit 0R instead.
 
 ### Capacitors
 
@@ -24,7 +26,7 @@
 | 100nF 1206 SMT 10% | [Mouser 80-C1206104K5RAC7867](https://www.mouser.co.uk/ProductDetail/80-C1206104K5RAC7867) | 7 | C1-4,C6,C21-22 |  |
 |   2u2 1206 SMT 10% | [Mouser 80-C1206C225K5RAC](https://www.mouser.co.uk/ProductDetail/80-C1206C225K5RAC) | 4 | C5,C7-9           |  |
 
-Note: C23 should not be be fitted
+Note: C23 shown on schematic as 47pF. Do not fit this part.
 
 ### Inductors
 
@@ -46,14 +48,14 @@ Note: C23 should not be be fitted
 
 |  Part Description | Supplier | Quantity | Part Ref | Notes |
 |-------------------|----------|----------|----------|-------|
-| 6-pin Mini DIN socket | [CPC]() | 1 | J1 | |
+| Lumberg TM 0508 A/6 6-pin Mini DIN socket | [CPC CN25154](https://cpc.farnell.com/lumberg/tm-0508-a-6/socket-mini-din-chassis-6-way/dp/CN25154) | 1 | J1 | |
 | Multicomp Pro 2214S-40SG-85 2x20 way 0.1" female header | [CPC CN21247](https://cpc.farnell.com/multicomp-pro/2214s-40sg-85/connector-rcpt-40pos-2-54mm/dp/CN21247) | 1 | J2 | for Raspberry Pi |
-| 1x3-way 0.1" male header | ** | 1 | J2 | |
+| 1x3-way 0.1" male header | ** | 1 | J3 | |
 | 1x20-way 0.1" male header | ** | 1 | J4 | |
 | 1x2-way 0.1" male header | ** | 1 | J5 | |
 | Pro Signal PSG01547 phono (yellow) jack | [CPC AV15005](https://cpc.farnell.com/pro-signal/psg01547/socket-phono-pcb-gold-yellow/dp/AV15005) | 1 | J6 | |
-| Cliff FCR684205T OTJ-5 Optical Transmitter [CPC CN20715](https://cpc.farnell.com/cliff-electronic-components/fcr684205t/optical-jack-transmitter-otj-5/dp/CN20715) | 1 | J7 | |
-| Cliff FC68131 3.5mm stereo jack | [CPC CN20161](https://cpc.farnell.com/cliff-electronic-components/fc68131/stereo-jack-3-5mm-3pos-pcb/dp/CN20161) | 1 | J8 | 
+| Cliff FCR684205T OTJ-5 Optical Transmitter | [CPC CN20715](https://cpc.farnell.com/cliff-electronic-components/fcr684205t/optical-jack-transmitter-otj-5/dp/CN20715) | 1 | J7 | |
+| Cliff FC68131 3.5mm stereo jack | [CPC CN20161](https://cpc.farnell.com/cliff-electronic-components/fc68131/stereo-jack-3-5mm-3pos-pcb/dp/CN20161) | 1 | J8 | |
 | Multicomp Pro 15 pin female high density DSub connector| [CPC CN11966](https://cpc.farnell.com/multicomp/spc15430/d-sub-pcb-connector-15-way-socket/dp/CN11966) | 1 | J9 | |
 | Multicomp Pro 9 pin male DSub connector | [CPC CN11148](https://cpc.farnell.com/multicomp-pro/5504f1-09p-01-03-f1/plug-d-pcb-r-a-9-way-bl/dp/CN11148) | 2 | J10-11 | |
 | Cliff DC10A 2.1mm power jack | [CPC CN14779](https://cpc.farnell.com/cliff-electronic-components/dc10a/socket-pcb-dc-power-2-1mm-pk10/dp/CN14779) | 1 | J12 | |
@@ -70,6 +72,6 @@ Note: C23 should not be be fitted
 |-------------------|----------|----------|----------|-------|
 | Tang Nano 20K | [SiPeed Tang Nano 20K](https://www.aliexpress.com/item/1005005581148230.html) | 1 | N/A | |
 | Pro Signal USB-A to 2.1mm power cable | [CPC CS32868](https://cpc.farnell.com/pro-signal/psg91613/lead-usb-5-5mm-5v-dc-type-m-barrel/dp/CS32868) | 1 | N/A | optional |
-| M2.5 x 11mm brass spacers | [CPC PC01763](https://cpc.farnell.com/ettinger/05-02-113/spacer-hex-m2-5-11mm-length-brass/dp/PC01763) | 8 | N/A | |
-| M2.5 x 5mm machine screw | | 12 | N/A |
-
+| M2.5 x 11mm brass hex spacer | [CPC PC01763](https://cpc.farnell.com/ettinger/05-02-113/spacer-hex-m2-5-11mm-length-brass/dp/PC01763) | 8 | N/A | |
+| M2.5 x 6mm machine screw | [CPC FN05316](https://cpc.farnell.com/multicomp-pro/mp006578/screw-pan-head-pozidriv-m2-5-6mm/dp/FN05316] | 12 | N/A |
+Pack of 100 |

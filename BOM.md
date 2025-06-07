@@ -20,11 +20,11 @@ Note: R23 shown on schematic as 100R; fit 0R instead.
 
 |  Part Description | Supplier | Quantity | Part Ref | Notes |
 |-------------------|----------|----------|----------|-------|
-|  47pF 50V 5%  1206 SMT | [Mouser 80-C1206C470J5GAC](https://www.mouser.co.uk/ProductDetail/80-C1206C470J5GAC) | 7 | C12-14,C18-20,C23 |  |
-| 120pF 50V 5%  1206 SMT | [Mouser 80-C1206C121J5GAC](https://www.mouser.co.uk/ProductDetail/80-C1206C121J5GAC) | 3 | C15-17            |  |
-|   4n7 50V 5%  1206 SMT | [Mouser 80-C1206C472K5RAC](https://www.mouser.co.uk/ProductDetail/80-C1206C472K5RAC) | 2 | C10-11            |  |
-| 100nF 50V 10% 1206 SMT | [Mouser 80-C1206104K5RAC7867](https://www.mouser.co.uk/ProductDetail/80-C1206104K5RAC7867) | 7 | C1-4,C6,C21-22 |  |
-|   2u2 50V 10% 1206 SMT | [Mouser 80-C1206C225K5RAC](https://www.mouser.co.uk/ProductDetail/80-C1206C225K5RAC) | 4 | C5,C7-9           |  |
+|  47pF 50V 5% C0G 1206 SMT | [Mouser 80-C1206C470J5GAC](https://www.mouser.co.uk/ProductDetail/80-C1206C470J5GAC) | 7 | C12-14,C18-20,C23 |  |
+| 120pF 50V 5% C0G 1206 SMT | [Mouser 80-C1206C121J5GAC](https://www.mouser.co.uk/ProductDetail/80-C1206C121J5GAC) | 3 | C15-17            |  |
+|   4n7 50V 5% X7R 1206 SMT | [Mouser 80-C1206C472K5RAC](https://www.mouser.co.uk/ProductDetail/80-C1206C472K5RAC) | 2 | C10-11            |  |
+| 100nF 50V 10% X7R 1206 SMT | [Mouser 80-C1206104K5RAC7867](https://www.mouser.co.uk/ProductDetail/80-C1206104K5RAC7867) | 7 | C1-4,C6,C21-22 |  |
+|   2u2 50V 10% X7R 1206 SMT | [Mouser 80-C1206C225K5RAC](https://www.mouser.co.uk/ProductDetail/80-C1206C225K5RAC) | 4 | C5,C7-9           |  |
 
 Note: C23 shown on schematic as 47pF. Do not fit this part.
 

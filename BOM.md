@@ -4,14 +4,14 @@
 
 |  Part Description | Supplier | Quantity | Part Ref | Notes |
 |-------------------|----------|----------|----------|-------|
-| 0R   1206 SMT | [Mouser 603-RC1206FR-100RL](https://www.mouser.co.uk/ProductDetail/603-RC1206FR-100RL)     | 1 | R23 |  |
-| 100R 1206 SMT | [Mouser 603-RC1206FR-10100RL](https://www.mouser.co.uk/ProductDetail/603-RC1206FR-10100RL) | 5 | R15-16,R20-22 |  |
-| 110R 1206 SMT | [Mouser 603-RC1206FR-07110RL](https://www.mouser.co.uk/ProductDetail/603-RC1206FR-07110RL) | 1 | R9 |  |
-| 180R 1206 SMT | [Mouser 603-RC1206FR-13180RL](https://www.mouser.co.uk/ProductDetail/603-RC1206FR-13180RL) | 3 | R17-19 |  |
-| 243R 1206 SMT | [Mouser 603-RC1206FR-07243RL](https://www.mouser.co.uk/ProductDetail/603-RC1206FR-07243RL) | 1 | R6 |  |
-| 330R 1206 SMT | [Mouser 603-RC1206FR-07330RL](https://www.mouser.co.uk/ProductDetail/603-RC1206FR-07330RL) | 7 | R1-4,R12-14 |  |
-| 470R 1206 SMT | [Mouser 603-RC1206FR-07470RL](https://www.mouser.co.uk/ProductDetail/603-RC1206FR-07470RL) | 2 | R10-11 |  |
-| 3K3  1206 SMT | [Mouser 603-RC1206FR-073K3L](https://www.mouser.co.uk/ProductDetail/603-RC1206FR-073K3L)   | 3 | R5,R7-8 |  |
+| 0R   250mW 1% 1206 SMT | [Mouser 603-RC1206FR-100RL](https://www.mouser.co.uk/ProductDetail/603-RC1206FR-100RL)     | 1 | R23 |  |
+| 100R 250mW 1% 1206 SMT | [Mouser 603-RC1206FR-10100RL](https://www.mouser.co.uk/ProductDetail/603-RC1206FR-10100RL) | 5 | R15-16,R20-22 |  |
+| 110R 250mW 1% 1206 SMT | [Mouser 603-RC1206FR-07110RL](https://www.mouser.co.uk/ProductDetail/603-RC1206FR-07110RL) | 1 | R9 |  |
+| 180R 250mW 1% 1206 SMT | [Mouser 603-RC1206FR-13180RL](https://www.mouser.co.uk/ProductDetail/603-RC1206FR-13180RL) | 3 | R17-19 |  |
+| 243R 250mW 1% 1206 SMT | [Mouser 603-RC1206FR-07243RL](https://www.mouser.co.uk/ProductDetail/603-RC1206FR-07243RL) | 1 | R6 |  |
+| 330R 250mW 1% 1206 SMT | [Mouser 603-RC1206FR-07330RL](https://www.mouser.co.uk/ProductDetail/603-RC1206FR-07330RL) | 7 | R1-4,R12-14 |  |
+| 470R 250mW 1% 1206 SMT | [Mouser 603-RC1206FR-07470RL](https://www.mouser.co.uk/ProductDetail/603-RC1206FR-07470RL) | 2 | R10-11 |  |
+| 3K3  250mW 1% 1206 SMT | [Mouser 603-RC1206FR-073K3L](https://www.mouser.co.uk/ProductDetail/603-RC1206FR-073K3L)   | 3 | R5,R7-8 |  |
 | Bourns 4K7 SIL pack (9 pins) | [Mouser 652-4609X-1LF-4.7K](https://www.mouser.co.uk/ProductDetail/652-4609X-1LF-4.7K) | 2 | RP1-2 | |
 
 Note: R23 shown on schematic as 100R; fit 0R instead.
@@ -20,11 +20,11 @@ Note: R23 shown on schematic as 100R; fit 0R instead.
 
 |  Part Description | Supplier | Quantity | Part Ref | Notes |
 |-------------------|----------|----------|----------|-------|
-|  47pF 1206 SMT 5%  | [Mouser 80-C1206C470J5GAC](https://www.mouser.co.uk/ProductDetail/80-C1206C470J5GAC) | 7 | C12-14,C18-20,C23 |  |
-| 120pF 1206 SMT 5%  | [Mouser 80-C1206C121J5GAC](https://www.mouser.co.uk/ProductDetail/80-C1206C121J5GAC) | 3 | C15-17            |  |
-|   4n7 1206 SMT 5%  | [Mouser 80-C1206C472K5RAC](https://www.mouser.co.uk/ProductDetail/80-C1206C472K5RAC) | 2 | C10-11            |  |
-| 100nF 1206 SMT 10% | [Mouser 80-C1206104K5RAC7867](https://www.mouser.co.uk/ProductDetail/80-C1206104K5RAC7867) | 7 | C1-4,C6,C21-22 |  |
-|   2u2 1206 SMT 10% | [Mouser 80-C1206C225K5RAC](https://www.mouser.co.uk/ProductDetail/80-C1206C225K5RAC) | 4 | C5,C7-9           |  |
+|  47pF 50V 5%  1206 SMT | [Mouser 80-C1206C470J5GAC](https://www.mouser.co.uk/ProductDetail/80-C1206C470J5GAC) | 7 | C12-14,C18-20,C23 |  |
+| 120pF 50V 5%  1206 SMT | [Mouser 80-C1206C121J5GAC](https://www.mouser.co.uk/ProductDetail/80-C1206C121J5GAC) | 3 | C15-17            |  |
+|   4n7 50V 5%  1206 SMT | [Mouser 80-C1206C472K5RAC](https://www.mouser.co.uk/ProductDetail/80-C1206C472K5RAC) | 2 | C10-11            |  |
+| 100nF 50V 10% 1206 SMT | [Mouser 80-C1206104K5RAC7867](https://www.mouser.co.uk/ProductDetail/80-C1206104K5RAC7867) | 7 | C1-4,C6,C21-22 |  |
+|   2u2 50V 10% 1206 SMT | [Mouser 80-C1206C225K5RAC](https://www.mouser.co.uk/ProductDetail/80-C1206C225K5RAC) | 4 | C5,C7-9           |  |
 
 Note: C23 shown on schematic as 47pF. Do not fit this part.
 

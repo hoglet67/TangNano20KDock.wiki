@@ -38,11 +38,13 @@ Note: C23 shown on schematic as 47pF. Do not fit this part.
 
 |  Part Description | Supplier | Quantity | Part Ref | Notes |
 |-------------------|----------|----------|----------|-------|
-| TXS0104ED | [Mouser 595-TXS0104ED](https://www.mouser.co.uk/ProductDetail/595-TXS0104ED) | 1 | U1 | |
+| TI TXS0104ED bidirectional level shifter | [Mouser 595-TXS0104ED](https://www.mouser.co.uk/ProductDetail/595-TXS0104ED) | 1 | U1 | SOIC-14 |
 | Multicomp Pro 2212S-20SG-85 1x20 way 0.1" female header| [CPC CN14539](https://cpc.farnell.com/multicomp-pro/2212s-20sg-85/socket-pcb-1-row-20way/dp/CN14539) | 2 | U2 | for Tang Nano 20K |
-| CS4354CSZ | [Mouser 777-CS4354-CSZ](https://www.mouser.co.uk/ProductDetail/777-CS4354-CSZ) | 1 | U3 | |
-| SN74LV165AD | [Mouser 595-SN74LV165ADR](https://www.mouser.co.uk/ProductDetail/595-SN74LV165ADR) | 2 | U4-5 | |
+| Cirrus Logic CS4354CSZ 24-bit DAC| [Mouser 777-CS4354-CSZ](https://www.mouser.co.uk/ProductDetail/777-CS4354-CSZ) | 1 | U3 | SOIC-14 |
+| TI SN74LV165AD 8-bit shift register | [Mouser 595-SN74LV165ADR](https://www.mouser.co.uk/ProductDetail/595-SN74LV165ADR) | 2 | U4-5 | SOIC-14 |
 | PMEG3020EP115 Schottky Diode | [Mouser 771-PMEG3020EP115](https://www.mouser.co.uk/ProductDetail/771-PMEG3020EP115) | 1 | D1 | |
+
+Note: All SOIC packages are the narrow body type (150 mil/3.9mm wide body)
 
 ### Connectors
 

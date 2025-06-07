@@ -66,7 +66,7 @@ Note: All SOIC packages are the narrow body type (150 mil/3.9mm wide body)
 | 1x3 way 0.1" male header | ** | 2 | JP3-4 | | 
 | 2x6 way 0.1" male header | ** | 1 | JP5 | |
 
-** is just standard 0.1" male header strip cut to length. A total of 79 pins is required. For example, two strips of [CPC CN21901](https://cpc.farnell.com/multicomp-pro/spc20484/header-1row-40way/dp/CN21901).
+** is just standard 0.1" male header strip cut to length. A total of 75 pins is required. For example, two strips of [CPC CN21901](https://cpc.farnell.com/multicomp-pro/spc20484/header-1row-40way/dp/CN21901).
 
 ### Miscellaneous
 

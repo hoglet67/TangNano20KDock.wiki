@@ -75,5 +75,4 @@ Note: All SOIC packages are the narrow body type (150 mil/3.9mm wide body)
 | Tang Nano 20K | [SiPeed Tang Nano 20K](https://www.aliexpress.com/item/1005005581148230.html) | 1 | N/A | |
 | Pro Signal USB-A to 2.1mm power cable | [CPC CS32868](https://cpc.farnell.com/pro-signal/psg91613/lead-usb-5-5mm-5v-dc-type-m-barrel/dp/CS32868) | 1 | N/A | optional |
 | M2.5 x 11mm brass hex spacer | [CPC PC01763](https://cpc.farnell.com/ettinger/05-02-113/spacer-hex-m2-5-11mm-length-brass/dp/PC01763) | 8 | N/A | |
-| M2.5 x 6mm machine screw | [CPC FN05316](https://cpc.farnell.com/multicomp-pro/mp006578/screw-pan-head-pozidriv-m2-5-6mm/dp/FN05316) | 12 | N/A |
-Pack of 100 |
+| M2.5 x 6mm machine screw | [CPC FN05316](https://cpc.farnell.com/multicomp-pro/mp006578/screw-pan-head-pozidriv-m2-5-6mm/dp/FN05316) | 12 | N/A | Pack of 100 |
